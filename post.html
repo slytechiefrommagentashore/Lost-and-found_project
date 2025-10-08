@@ -4,33 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Post Lost Item</title>
+    <link rel="icon" type="image/png" href="image/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="image/favicon.svg" />
+    <link rel="shortcut icon" href="image/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Lost & found" />
+    <link rel="manifest" href="image/site.webmanifest" />
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="post.css">
 </head>
-<body>
+<body class="form-page">
     <header>
-        <h1>Post Lost Item</h1>
         <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="find.html">Find Lost Item</a></li>
-            </ul>
+            <div class="nav-container">
+                <a href="index.html" class="logo-link">
+                    <img src="lost and found logo.jpg" alt="Lost & Found Logo" class="logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="find.html">Find Item</a></li>
+                </ul>
+            </div>
         </nav>
     </header>
-    <main>
+    <main class="main-content">
+        <h1 class="form-title">Post a Lost or Found Item</h1>
         <form id="postForm">
             <label for="itemName">Item Name:</label>
-            <input type="text" id="itemName" required><br>
+            <input type="text" id="itemName" required>
 
             <label for="itemDescription">Description:</label>
-            <textarea id="itemDescription" required></textarea><br>
+            <textarea id="itemDescription" required></textarea>
 
-            <label for="lostDate">Lost Date:</label>
-            <input type="date" id="lostDate" required><br>
+            <label for="itemDate">Date:</label>
+            <input type="date" id="itemDate" required>
 
             <label for="contactInfo">Contact Info:</label>
-            <input type="text" id="contactInfo" required><br>
+            <input type="text" id="contactInfo" required>
 
-            <button type="submit">Post Item</button>
+            <button type="submit" class="button">Post Item</button>
         </form>
     </main>
 

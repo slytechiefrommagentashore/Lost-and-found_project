@@ -4,20 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Find Lost Item</title>
+    <link rel="icon" type="image/png" href="image/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="image/favicon.svg" />
+    <link rel="shortcut icon" href="image/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Lost & found" />
+    <link rel="manifest" href="image/site.webmanifest" />
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="find.css">
 </head>
-<body>
+<body class="content-page">
     <header>
-        <h1>Find Lost Item</h1>
         <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="post.html">Post Lost Item</a></li>
-            </ul>
+            <div class="nav-container">
+                <a href="index.html" class="logo-link">
+                    <img src="lost and found logo.jpg" alt="Lost & Found Logo" class="logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="post.html">Post Item</a></li>
+                </ul>
+            </div>
         </nav>
     </header>
-    <main>
-        <div id="itemsList"></div>
+    <main class="main-content">
+        <h1 class="page-title">Find a Lost Item</h1>
+        <div class="search-container">
+            <input type="text" id="searchBar" class="search-bar" placeholder="Search for items...">
+        </div>
+        <div id="itemsList" class="items-grid"></div>
     </main>
 
     <script src="script_find.js"></script>
